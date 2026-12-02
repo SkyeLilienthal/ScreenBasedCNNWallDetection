@@ -1,0 +1,27 @@
+
+# Unity generated folders
+[Aa]I project/[Ll]ibrary/
+[Aa]I project/[Tt]emp/
+[Aa]I project/[Oo]bj/
+[Aa]I project/[Bb]uild/
+[Aa]I project/[Bb]uilds/
+[Aa]I project/[Ll]ogs/
+[Aa]I project/[Mm]emoryCaptures/
+[Aa]I project/[Uu]ser[Ss]ettings/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Unity generated files
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+AI project.zip
