@@ -5,7 +5,7 @@ import sys
 import os
 
 # Load trained model
-model = keras.models.load_model("best_xray_model.keras")
+model = keras.models.load_model("best_xray_modelfinal.keras")
 
 def predict_image(image_path):
 
