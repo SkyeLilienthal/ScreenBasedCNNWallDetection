@@ -64,7 +64,6 @@ model = keras.Sequential([
 
     # Convolution Block 4
     layers.Conv2D(256, (3, 3), padding="same", activation="relu"),
-    # layers.MaxPooling2D((2, 2)),
 
     # Classification
     layers.GlobalAveragePooling2D(),
@@ -78,7 +77,7 @@ model = keras.Sequential([
 model.summary()
 
 model.compile(
-    optimizer=keras.optimizers.Adam(learning_rate=0.0001),
+    optimizer=keras.optimizers.Adam(learning_rate=0.001),
 
     loss="binary_crossentropy",
 
@@ -107,7 +106,7 @@ reduce_lr = keras.callbacks.ReduceLROnPlateau(
 
 # Save the best-performing model
 checkpoint = keras.callbacks.ModelCheckpoint(
-    "best_xray_model.keras",
+    "best_xray_modelfinal.keras",
     monitor="val_loss",
     save_best_only=True
 )
@@ -135,7 +134,7 @@ print("Class weights:", class_weights)
 history = model.fit(
     train_data,
     validation_data=val_data,
-    epochs=50,
+    epochs=25,
     callbacks=[
         early_stopping,
         reduce_lr,
@@ -161,4 +160,4 @@ plt.title("Loss")
 plt.xlabel("Epoch")
 plt.legend()
 
-plt.savefig("Results/learning_curves.png", dpi=300, bbox_inches="tight")
+plt.savefig("Results/learning_curvesfinal.png", dpi=300, bbox_inches="tight")

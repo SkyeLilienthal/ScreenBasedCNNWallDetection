@@ -22,7 +22,7 @@ test_data = keras.utils.image_dataset_from_directory(
 )
 
 # Load the best saved model
-model = keras.models.load_model("best_xray_model.keras")
+model = keras.models.load_model("best_xray_modelfinal.keras")
 
 # Evaluate testing data
 results = model.evaluate(test_data)
@@ -46,12 +46,12 @@ cm = confusion_matrix(y_true, y_pred)
 display = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=["Legit", "Cheating"])
 display.plot(cmap="Blues")
 Path("Results").mkdir(parents=True, exist_ok=True)
-display.figure_.savefig("Results/confusion_matrix.png", dpi=300, bbox_inches="tight")
+display.figure_.savefig("Results/confusion_matrixfinal.png", dpi=300, bbox_inches="tight")
 plt.close(display.figure_)
-print("\nConfusion matrix saved under Results as 'confusion_matrix.png'.")
+print("\nConfusion matrix saved under Results as 'confusion_matrixfinal.png'.")
 
 # Generate classification report
-with open("Results/evaluationreport.txt", "w", encoding="utf-8") as file:
+with open("Results/classificationreportfinal.txt", "w", encoding="utf-8") as file:
     file.write("Classification Report:\n")
     file.write(classification_report(
         y_true,
@@ -68,3 +68,4 @@ with open("Results/evaluationreport.txt", "w", encoding="utf-8") as file:
     file.write(f"Maximum: {np.max(y_scores)}\n")
     file.write(f"Mean: {np.mean(y_scores)}\n")
     file.write(f"Median: {np.median(y_scores)}\n")
+print("\nClassification report saved under Results as 'classificationreportfinal.txt'.")

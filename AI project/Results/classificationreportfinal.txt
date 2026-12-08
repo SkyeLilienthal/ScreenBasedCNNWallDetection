@@ -1,0 +1,19 @@
+Classification Report:
+              precision    recall  f1-score   support
+
+       Legit       0.94      0.93      0.93      1045
+    Cheating       0.92      0.93      0.93       955
+
+    accuracy                           0.93      2000
+   macro avg       0.93      0.93      0.93      2000
+weighted avg       0.93      0.93      0.93      2000
+
+Prediction Distribution:
+Predicted Legit: 1035
+Predicted Cheating: 965
+
+Prediction Probability Statistics:
+Minimum: 3.978845597885083e-06
+Maximum: 1.0
+Mean: 0.4595215916633606
+Median: 0.28467389941215515
