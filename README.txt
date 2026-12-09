@@ -2,7 +2,8 @@ We developed this project to simulate and detect rendering behind walls (represe
 
 Unity:
 * You can utilize the Unity project to generate training and testing data. You can swap between testing and training via the boolean in the experiment manager gameobject. 
-* You obtain data by running the project (you do not need to export it). Make sure that the screenshots that you obtain fit the CNN's resolution. Change the game view to fit the pixel width and height images needed. Our resolution is 826 x 400, make sure that you change the resolution to match your CNN structure if you change our CNN code.
+* You obtain data by running the project (you do not need to export it). 
+* Make sure that the screenshots that you obtain fit the CNN's resolution. Change the game view to fit the pixel width and height images needed. Our resolution is 826 x 400, make sure that you change the resolution to match your CNN structure if you change our CNN code.
 * You can search for the files in your LocalLow folder. For my machine, files are stored in: C:\Users\there\AppData\LocalLow\DefaultCompany\AI project; however, yours may differ.
 
 Python files:
